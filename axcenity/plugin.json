@@ -1,0 +1,16 @@
+{
+    "id": "axcenity",
+    "name": "Axcenity",
+    "author": "Axcenity",
+    "version": "1.1.0",
+    "description": "The Axcenity Hub's look for Pelican: colours, self-hosted fonts, dot grid, lava-lamp glow, glass panels, console type and server cards",
+    "category": "theme",
+    "url": "https://github.com/Axcenity-Studios/Axcenity-Pelican-Theme",
+    "update_url": "",
+    "namespace": "Axcenity\\Axcenity",
+    "class": "AxcenityPlugin",
+    "panels": null,
+    "panel_version": "1.0.0-rc.4",
+    "api_version": 1,
+    "composer_packages": null
+}
